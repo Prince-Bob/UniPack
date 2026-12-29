@@ -15,5 +15,5 @@ Last updated: 30 December 2026
 
 We don't run ads or third-party analytics, and we don't sell your data.
 
-**Contact:** kunyao.tan1@gmail.com
+**Contact:** kenshinbad@gmail.com
 ```[cite: 4, 8]
